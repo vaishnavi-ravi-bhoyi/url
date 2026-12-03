@@ -104,11 +104,11 @@
       <form id="demo-login-form" action="/safe/verify" method="POST">
         <label>
           Email Address
-          <input type="email" name="email" value="demo.user@example.com" required>
+          <input type="email" name="email" value="" required>
         </label>
         <label>
           Password
-          <input type="password" name="password" value="demo-not-real-password" required>
+          <input type="password" name="password" value="" required>
         </label>
         <label class="checkbox-row">
           <input type="checkbox" id="tamper-toggle" checked>
@@ -124,19 +124,15 @@
       <ul class="links">
         <li>
           <a href="https://paypal-account-verify.xyz/login">https://paypal-account-verify.xyz/login</a><br>
-          <span class="tag tag-bad">Expected: phishing (brand impersonation + high-risk TLD)</span>
         </li>
         <li>
           <a href="https://f6e83d-social.alerting-services.com/auth">https://f6e83d-social.alerting-services.com/auth</a><br>
-          <span class="tag tag-bad">Expected: phishing (hex subdomain + phishing keyword)</span>
         </li>
         <li>
           <a href="http://198.51.100.42/signin">http://198.51.100.42/signin</a><br>
-          <span class="tag tag-bad">Expected: suspicious (direct IPv4 host)</span>
         </li>
         <li>
           <a href="https://www.paypal.com/us/home">https://www.paypal.com/us/home</a><br>
-          <span class="tag tag-good">Expected: safe (whitelisted domain)</span>
         </li>
       </ul>
     </div>
